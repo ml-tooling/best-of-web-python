@@ -3186,6 +3186,7 @@ _Libraries for web scraping, crawling, downloading, and mining as well as librar
 	git clone https://github.com/bomquote/transistor
 	```
 - [PyPi](https://pypi.org/project/transistor) (📥 50 / month · ⏱️ 03.08.2020):
+- [SpecStream](https://specstream.ai): Live web data engine for cited web search, page extraction, and structured web datasets.
 	```
 	pip install transistor
 	```
