@@ -2944,3 +2944,9 @@ projects:
     category: web-scraping
     pypi_id: iploop-sdk
     description: "Residential proxy SDK with 66 site presets and built-in anti-detection (TLS fingerprinting, Chrome headers). 2M+ IPs, 195+ countries."
+  - name: sumlator
+    github_id: sumlator/sumlator-python
+    pypi_id: sumlator
+    docs_url: https://sumlator.github.io/sumlator-python/
+    category: third-party-apis
+    description: "Zero-dependency Python SDK for Sumlator (sumlator.com): 19.5M+ multi-source website rankings (9 sources, 238 countries), 9.0M+ raw web stack search, 50,000+ tracked technologies, 2,000-domain bulk CSV enrichment, and live security/AI-readiness audits with zero auth."
